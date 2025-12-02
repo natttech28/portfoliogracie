@@ -1,0 +1,74 @@
+body {
+h1 {
+text-align: center;
+padding: 20px;
+font-family: "Pirata One", sans-serif;
+color: #5a0a1e; 
+}
+
+
+h2 {
+font-family: "Pirata One", sans-serif; 
+color: #5a0a1e;
+}
+
+h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: normal;
+    color: #5a0a1e;
+
+}
+
+
+ul li {
+font-family: "Poppins", sans-serif;
+color: #5a0a1e;
+margin-bottom: 6px;
+}
+
+
+.bloco {
+background-color: #d9d9d9;
+padding: 20px;
+margin: 20px;
+border-radius: 10px;
+}
+
+
+.perfil {
+display: flex;
+align-items: center;
+gap: 20px;
+}
+
+
+.foto {
+width: 200px;
+border-radius: 10px;
+}
+
+
+.musica {
+background-color: #cfcfcf; 
+}
+
+
+a {
+color: #5a0a1e;
+text-decoration: none;
+font-weight: bold;
+}
+
+
+a:hover {
+text-decoration: underline;
+}
+
+
+footer {
+text-align: center;
+padding: 20px;
+margin-top: 20px;
+background-color: #d9d9d9;
+font-size: 14px;
+}
